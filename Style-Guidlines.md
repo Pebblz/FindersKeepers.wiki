@@ -1,0 +1,1 @@
+The rules to follow when editing code in the Finders Keepers project
